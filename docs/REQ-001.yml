@@ -1,4 +1,7 @@
 prefix: REQ
 id: 001
 text: This is a brake system.
-links: []
+links:
+  - tests/test_brake.py::test_apply_brake
+  - tests/test_brake.py::test_release_brake
+  - tests/test_brake.py::test_initial_state

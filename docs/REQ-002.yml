@@ -1,0 +1,7 @@
+prefix: REQ
+id: 002
+text: The car must maintain a set speed with Cruise Control, and adjust speed automatically with Adaptive Cruise Control to maintain a safe distance.
+links:
+  - tests/test_cruise.py::test_cruise_activate
+  - tests/test_cruise.py::test_cruise_deactivate
+  - tests/test_cruise.py::test_acc_activate
